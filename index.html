@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Escola Ferrari – Serra/ES</title>
+  <meta name="description" content="Centro de Formação de Condutores Auto Escola Ferrari. CNH A, B, AB, primeira habilitação, renovação e aulas práticas em Serra, ES." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Biblioteca de Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho e Navegação -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <span class="logo__icon"><i class="fa-solid fa-car"></i></span>
+        <div class="logo__text">
+          <span class="logo__name">Auto Escola Ferrari</span>
+          <span class="logo__sub">Centro de Formação de Condutores</span>
+        </div>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav__link">Início</a>
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#diferenciais" class="nav__link">Diferenciais</a>
+        <a href="#contato" class="nav__link">Contato</a>
+        <a href="https://wa.me/552730991661" target="_blank" class="btn btn--wpp header__wpp">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Seção Principal -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg-overlay"></div>
+    <img
+      src="https://images.pexels.com/photos/4606347/pexels-photo-4606347.jpeg?auto=compress&cs=tinysrgb&w=1600"
+      alt="Instrutor dirigindo – Auto Escola Ferrari"
+      class="hero__img"
+    />
+    <div class="container hero__content">
+      <span class="hero__badge">Serra · Espírito Santo</span>
+      <h1 class="hero__title">Sua CNH com quem tem <em>resultado</em></h1>
+      <p class="hero__desc">
+        Uma das 5 melhores taxas de aprovação da Grande Vitória. Formando condutores seguros desde 2013.
+      </p>
+      <div class="hero__ctas">
+        <a href="https://wa.me/552730991661" target="_blank" class="btn btn--primary btn--lg">
+          <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+        <a href="#servicos" class="btn btn--outline btn--lg">Ver Serviços</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- Indicadores da Empresa -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat">
+        <span class="stat__number" data-target="11">0</span><span class="stat__unit">+</span>
+        <span class="stat__label">Anos de experiência</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number" data-target="5">0</span><span class="stat__unit">º</span>
+        <span class="stat__label">Melhor taxa de aprovação GV</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number" data-target="3">0</span><span class="stat__unit"></span>
+        <span class="stat__label">Categorias de CNH</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number" data-target="100">0</span><span class="stat__unit">%</span>
+        <span class="stat__label">Compromisso com o aluno</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre a Auto Escola -->
+  <section class="sobre" id="sobre">
+    <div class="container sobre__grid">
+      <div class="sobre__img-wrap">
+        <img
+          src="https://images.pexels.com/photos/9518021/pexels-photo-9518021.jpeg?auto=compress&cs=tinysrgb&w=800"
+          alt="Instrutor com aluno durante aula prática – Auto Escola Ferrari"
+          class="sobre__img"
+        />
+        <div class="sobre__badge-flutuante">
+          <i class="fa-solid fa-trophy"></i>
+          <span>Top 5 GV<br>em aprovação</span>
+        </div>
+      </div>
+      <div class="sobre__texto">
+        <span class="eyebrow">Quem somos</span>
+        <h2 class="section-title">Auto Escola Ferrari — <br>tradição e resultado</h2>
+        <p>
+          Fundada em 2013, a Auto Escola Ferrari é um Centro de Formação de Condutores localizado no coração do bairro Parque Residencial Laranjeiras, em Serra/ES. Com mais de uma década formando motoristas, nos tornamos referência regional em qualidade de ensino.
+        </p>
+        <p>
+          Nossa diretora, <strong>Anny Christy Ferreira Lyra</strong>, lidera uma equipe dedicada que acredita que um bom condutor começa com uma boa formação: técnica, segura e humanizada.
+        </p>
+        <p>
+          Oferecemos atendimento personalizado, aulas teóricas e práticas bem estruturadas, e todo o suporte necessário para você tirar sua CNH com confiança.
+        </p>
+        <a href="#contato" class="btn btn--primary">
+          <i class="fa-solid fa-map-pin"></i> Como chegar
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços Oferecidos -->
+  <section class="servicos" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">O que oferecemos</span>
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-desc">Tudo que você precisa para tirar ou renovar sua habilitação em um só lugar.</p>
+      </div>
+      <div class="servicos__grid">
+
+        <div class="card-servico">
+          <div class="card-servico__icon" style="background:#c0392b;">
+            <i class="fa-solid fa-motorcycle"></i>
+          </div>
+          <h3>CNH Categoria A</h3>
+          <p>Habilitação para motocicletas, motonetas e similares. Aulas teóricas e práticas completas.</p>
+          <a href="https://wa.me/552730991661?text=Olá,%20gostaria%20de%20saber%20sobre%20a%20CNH%20categoria%20A!" target="_blank" class="card-servico__link">
+            Saiba mais <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="card-servico card-servico--destaque">
+          <div class="card-servico__icon" style="background:#e67e22;">
+            <i class="fa-solid fa-car"></i>
+          </div>
+          <h3>CNH Categoria B</h3>
+          <p>Habilitação para carros de passeio e utilitários. O mais procurado — e nossa especialidade.</p>
+          <span class="card-servico__tag">Mais popular</span>
+          <a href="https://wa.me/552730991661?text=Olá,%20gostaria%20de%20saber%20sobre%20a%20CNH%20categoria%20B!" target="_blank" class="card-servico__link">
+            Saiba mais <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="card-servico">
+          <div class="card-servico__icon" style="background:#27ae60;">
+            <i class="fa-solid fa-car-side"></i>
+          </div>
+          <h3>CNH Categoria AB</h3>
+          <p>Habilitação combinada para moto e carro. Ideal para quem quer total liberdade nas estradas.</p>
+          <a href="https://wa.me/552730991661?text=Olá,%20gostaria%20de%20saber%20sobre%20a%20CNH%20categoria%20AB!" target="_blank" class="card-servico__link">
+            Saiba mais <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="card-servico">
+          <div class="card-servico__icon" style="background:#2980b9;">
+            <i class="fa-solid fa-id-card"></i>
+          </div>
+          <h3>Primeira Habilitação</h3>
+          <p>Nunca teve CNH? Te acompanhamos do zero: processo no Detran, exames médicos, teórico e prático.</p>
+          <a href="https://wa.me/552730991661?text=Olá,%20gostaria%20de%20tirar%20minha%20primeira%20habilitação!" target="_blank" class="card-servico__link">
+            Saiba mais <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="card-servico">
+          <div class="card-servico__icon" style="background:#8e44ad;">
+            <i class="fa-solid fa-rotate"></i>
+          </div>
+          <h3>Renovação de CNH</h3>
+          <p>CNH vencida ou vencendo? Cuidamos de toda a parte burocrática e médica para você.</p>
+          <a href="https://wa.me/552730991661?text=Olá,%20gostaria%20de%20informações%20sobre%20renovação%20de%20CNH!" target="_blank" class="card-servico__link">
+            Saiba mais <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="card-servico">
+          <div class="card-servico__icon" style="background:#16a085;">
+            <i class="fa-solid fa-road"></i>
+          </div>
+          <h3>Aulas Avulsas</h3>
+          <p>Já tem CNH mas quer praticar mais? Oferecemos aulas práticas avulsas para ganhar segurança.</p>
+          <a href="https://wa.me/552730991661?text=Olá,%20gostaria%20de%20aulas%20avulsas!" target="_blank" class="card-servico__link">
+            Saiba mais <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <span class="eyebrow eyebrow--light">Por que nos escolher</span>
+        <h2 class="section-title section-title--light">Nossos diferenciais</h2>
+      </div>
+      <div class="diferenciais__grid">
+        <div class="diferencial">
+          <div class="diferencial__icon"><i class="fa-solid fa-trophy"></i></div>
+          <h4>Top 5 em aprovação</h4>
+          <p>Uma das 5 melhores taxas de aprovação em todo o Gran Vitória. Nosso resultado fala por si.</p>
+        </div>
+        <div class="diferencial">
+          <div class="diferencial__icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h4>Instrutores experientes</h4>
+          <p>Equipe capacitada, paciente e comprometida com o aprendizado de cada aluno.</p>
+        </div>
+        <div class="diferencial">
+          <div class="diferencial__icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <h4>Atendimento via WhatsApp</h4>
+          <p>Tire dúvidas, agende aulas e acompanhe seu processo diretamente pelo celular.</p>
+        </div>
+        <div class="diferencial">
+          <div class="diferencial__icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h4>Ensino seguro</h4>
+          <p>Formamos condutores conscientes e preparados para o trânsito real — não apenas para a prova.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria de Fotos -->
+  <section class="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Nosso ambiente</span>
+        <h2 class="section-title">Estrutura e frota</h2>
+      </div>
+      <div class="galeria__grid">
+        <div class="galeria__item galeria__item--wide">
+          <!-- Frota de veículos de aprendizagem -->
+          <img src="https://images.pexels.com/photos/37112146/pexels-photo-37112146.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Veículos da frota de autoescola com placa de aprendiz" />
+          <div class="galeria__caption">Frota com identificação de aprendiz</div>
+        </div>
+        <div class="galeria__item">
+          <!-- Área de treinamento prático -->
+          <img src="https://images.pexels.com/photos/5660850/pexels-photo-5660850.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Carro popular no pátio de manobras com cones" />
+          <div class="galeria__caption">Pátio de manobras com cones</div>
+        </div>
+        <div class="galeria__item">
+          <!-- Treinamento para categoria A -->
+          <img src="https://images.pexels.com/photos/27650726/pexels-photo-27650726.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pista de moto do Detran – Brasil" />
+          <div class="galeria__caption">Pista de moto – Detran</div>
+        </div>
+        <div class="galeria__item">
+          <!-- Aula prática em andamento -->
+          <img src="https://images.pexels.com/photos/14667461/pexels-photo-14667461.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Vista do interior do carro durante aula prática" />
+          <div class="galeria__caption">Visão do aluno durante a aula</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Informações de Contato -->
+  <section class="contato" id="contato">
+    <div class="container contato__grid">
+
+      <div class="contato__info">
+        <span class="eyebrow">Fale conosco</span>
+        <h2 class="section-title">Venha nos conhecer</h2>
+        <p>Estamos prontos para tirar suas dúvidas e ajudar você a dar o primeiro passo para sua CNH.</p>
+
+        <ul class="contato__lista">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Endereço</strong>
+              <span>Av. Central, 1585 – Parque Res. Laranjeiras<br>Serra – ES, CEP 29165-130</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Telefone</strong>
+              <a href="tel:+552730991661">(27) 3099-1661</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/552730991661" target="_blank">(27) 3099-1661</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <strong>Funcionamento</strong>
+              <span>Segunda a Sexta: 8h – 18h<br>Sábado: 8h – 12h</span>
+            </div>
+          </li>
+        </ul>
+
+        <a href="https://wa.me/552730991661?text=Olá,%20vim%20pelo%20site%20e%20quero%20mais%20informações!" target="_blank" class="btn btn--primary btn--lg">
+          <i class="fa-brands fa-whatsapp"></i> Iniciar conversa
+        </a>
+      </div>
+
+      <div class="contato__mapa">
+        <iframe
+          title="Localização Auto Escola Ferrari – Serra ES"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3740.4!2d-40.298!3d-20.129!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sAv.%20Central%2C%201585%20-%20Parque%20Res.%20Laranjeiras%2C%20Serra%20-%20ES%2C%2029165-130!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Atalho para WhatsApp -->
+  <a
+    href="https://wa.me/552730991661?text=Olá,%20vim%20pelo%20site%20e%20quero%20mais%20informações!"
+    target="_blank"
+    class="wpp-float"
+    aria-label="WhatsApp"
+    id="wppFloat"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wpp-float__tooltip">Falar no WhatsApp</span>
+  </a>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__icon"><i class="fa-solid fa-car"></i></span>
+        <div>
+          <strong>Auto Escola Ferrari</strong>
+          <span>Centro de Formação de Condutores</span>
+        </div>
+      </div>
+      <p class="footer__copy">
+        © 2025 Auto Escola Ferrari – Serra/ES. Todos os direitos reservados.<br>
+        Av. Central, 1585 – Parque Res. Laranjeiras · (27) 3099-1661
+      </p>
+      <div class="footer__links">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
